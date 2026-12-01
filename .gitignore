@@ -1,0 +1,3 @@
+node_modules/
+# data/state.json is your logged-in session — never commit it
+data/

@@ -1,0 +1,13 @@
+{
+  "name": "club-keeper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "node src/login.js",
+    "start": "node src/run.js"
+  },
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}

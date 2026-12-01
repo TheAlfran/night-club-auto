@@ -1,0 +1,8 @@
+services:
+  club-keeper:
+    build: .
+    restart: always
+    init: true
+    shm_size: "1gb"
+    volumes:
+      - ./data:/app/data
